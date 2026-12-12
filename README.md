@@ -284,9 +284,49 @@ My contributions included:
 - Secure database connection management.
 - Database migration automation.
 
+
 ## Project Visualisations
 
-Database schema diagrams and selected implementation evidence will be included here.
+### Student Accommodation — Entity Relationship Diagram
+
+```mermaid
+erDiagram
+    STAFF ||--o{ STUDENT : advises
+    DEGREE_COURSE ||--o{ STUDENT : enrols
+    STAFF ||--o| HALL : manages
+    HALL o|--o{ ROOM : contains
+    FLAT o|--o{ ROOM : contains
+    STUDENT ||--o{ FAMILY_MEMBER : has
+    STUDENT ||--o{ NEXT_OF_KIN : identifies
+    STUDENT ||--o{ LEASE : holds
+    ROOM o|--o{ LEASE : allocated
+    STUDIO_UNIT o|--o{ LEASE : allocated
+    LEASE ||--o{ INVOICE : generates
+    STAFF ||--o{ INSPECTION : conducts
+    FLAT o|--o{ INSPECTION : receives
+    STUDIO_UNIT o|--o{ INSPECTION : receives
+```
+
+### Database Design Highlights
+
+- 12 relational database tables.
+- Primary and foreign key relationships.
+- Referential integrity.
+- UNIQUE, CHECK and NOT NULL constraints.
+- Default values and business-rule enforcement.
+- Exclusive accommodation allocation.
+- Lease and invoice management.
+- Accommodation inspection management.
+
+### Business Rules
+
+- A room belongs to either a hall or a flat.
+- A lease applies to either a room or a studio unit.
+- An inspection applies to either a flat or a studio unit.
+- Each lease requires a minimum duration of three semesters.
+- Each lease and semester combination has a unique invoice.
+- Student flats contain four or five bedrooms.
+```
 
 ## Acknowledgements
 
