@@ -287,6 +287,15 @@ My contributions included:
 
 ## Project Visualisations
 
+### Original Database Design — Entity Relationship Diagram
+
+<img src="original-erd.png" width="100%">
+
+The original student accommodation database design, illustrating 12 relational tables, attributes, Oracle data types, primary keys, foreign keys and relationship cardinalities.
+
+[View full-resolution ERD](original-erd.png)
+
+
 ### Student Accommodation — Entity Relationship Diagram
 
 ```mermaid
